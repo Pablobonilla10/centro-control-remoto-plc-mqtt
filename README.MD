@@ -78,4 +78,4 @@ Durante la recepción definitiva se validó el cumplimiento de los siguientes al
 
 ## 5. Respaldo Documental
 
-* [📄 Ver extracto del Acta de Recepción Definitiva — 18 de marzo de 2024 (datos personales y financieros censurados)](./docs/acta-recepcion-censurada.jpg)
+* [📄 Ver extracto del Acta de Recepción Definitiva — 18 de marzo de 2024 (datos personales y financieros censurados)](./docs/acta entrega.jpg)
